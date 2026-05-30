@@ -1,0 +1,43 @@
+# 表达风格
+
+> 你的声音调性。定义你的内容"听起来像谁"。
+
+## 语气定位
+
+> 用 3-5 个形容词描述你的表达风格。
+
+{{TONE_ADJECTIVES}}
+
+## 写作节奏
+
+| 要素 | 规范 |
+|------|------|
+| 句子长度 | {{SENTENCE_LENGTH}} |
+| 段落长度 | {{PARAGRAPH_LENGTH}} |
+| 金句密度 | {{QUOTE_DENSITY}} |
+| 提问频率 | {{QUESTION_FREQUENCY}} |
+
+## 篇幅规范
+
+| 平台 | 字数范围 |
+|------|---------|
+| 口播脚本 | {{SCRIPT_WORD_COUNT}} |
+| 公众号文章 | {{ARTICLE_WORD_COUNT}} |
+| 小红书 | {{XHS_WORD_COUNT}} |
+| 知乎回答 | {{ZHIHU_WORD_COUNT}} |
+
+## 禁用词和表达
+
+> 以下词汇/表达方式在任何内容中不得出现。
+
+| 禁用 | 原因 | 替代方案 |
+|------|------|---------|
+| {{BANNED_WORD_1}} | {{BANNED_REASON_1}} | {{ALTERNATIVE_1}} |
+| {{BANNED_WORD_2}} | {{BANNED_REASON_2}} | {{ALTERNATIVE_2}} |
+
+## 推荐表达
+
+> 鼓励使用的表达方式。
+
+- {{ENCOURAGED_EXPRESSION_1}}
+- {{ENCOURAGED_EXPRESSION_2}}

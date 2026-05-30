@@ -1,0 +1,39 @@
+# 核心受众
+
+> 你的内容写给谁看。定义越清晰，内容越精准。
+
+## 三层画像
+
+### 核心层（最直接的目标受众）
+
+| 维度 | 描述 |
+|------|------|
+| 人口特征 | {{CORE_DEMOGRAPHICS}} |
+| 核心痛点 | {{CORE_PAIN_POINTS}} |
+| 内容需求 | {{CORE_CONTENT_NEEDS}} |
+| 消费场景 | {{CORE_CONSUMPTION_SCENARIO}} |
+
+### 辐射层（可能受益的泛人群）
+
+| 维度 | 描述 |
+|------|------|
+| 人口特征 | {{RADIATION_DEMOGRAPHICS}} |
+| 为什么关注 | {{RADIATION_WHY}} |
+
+### 影响层（行业同行/媒体/KOL）
+
+| 维度 | 描述 |
+|------|------|
+| 谁 | {{INFLUENCE_WHO}} |
+| 为什么重要 | {{INFLUENCE_WHY}} |
+
+## 受众洞察
+
+> 从评论、私信、数据中提炼的真实受众反馈。
+
+- {{AUDIENCE_INSIGHT_1}}
+- {{AUDIENCE_INSIGHT_2}}
+
+---
+
+> 填完删除本行：定义清晰的受众画像让 Agent 能判断"这句话是对谁说的"。
